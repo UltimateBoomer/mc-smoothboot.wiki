@@ -1,3 +1,3 @@
 [Home](https://github.com/UltimateBoomer/mc-smoothboot/wiki)
 
-[Version Support]()
+[Version Support](https://github.com/UltimateBoomer/mc-smoothboot/wiki/Version-Support)
