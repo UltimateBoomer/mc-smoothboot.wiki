@@ -9,4 +9,4 @@ Smooth Boot is available in these Minecraft/mod loader versions:
 
 \* : May require MixinBootstrap
 
-To check if Smooth Boot is working, look in the log file for `Smooth Boot config initialized` or `Initialized client/server game thread`.
+To check if Smooth Boot is working, look in the log file for `Smooth Boot config initialized` (Fabric), `Initialized client game thread` (Forge client) or `Initialized server game thread` (Forge server).
