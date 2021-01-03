@@ -1,5 +1,3 @@
-# Version Support
-
 Smooth Boot is available in these Minecraft/mod loader versions:
 
 | | 1.12 | 1.14 | 1.15 | 1.16 |

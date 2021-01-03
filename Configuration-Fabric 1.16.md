@@ -1,6 +1,4 @@
-# Configuration - Fabric 1.16
-
-### Thread Count
+## Thread Count
 
 Thread count changes the number of threads used by the workers.
 Workers or executors are used for running tasks in parallel using multiple threads.
@@ -13,7 +11,7 @@ Option | Smooth Boot Default Value | Vanilla Default Value | Notes
 Bootstrap Worker Thread Count | 1 | Total CPU threads, up to 7 | Bootstrap Worker is used only by datafixer builders when the game is first loading. Leave at 1 because the tasks doesn't scale well with multithreading. Could be system dependent so you may want to test it.
 Main Worker Thread Count | 1/2 of total CPU threads | Total CPU threads, up to 7 | Main Worker is used by most parallel tasks such as stitching sprite atlas. Change this affects loading times, and may have an impact on in-game performance.
 
-### Thread Priority
+## Thread Priority
 
 Thread priority changes the priority given to each of the threads.
 The parameter is between 1 and 10, with 5 being the default.
