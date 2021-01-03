@@ -7,7 +7,9 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md"
+      "Home.md",
+      "Version-Support.md",
+      "Configuration.md"
     ]
   },
   "separator": "_",
