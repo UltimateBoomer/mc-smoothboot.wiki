@@ -12,7 +12,7 @@
       "Configuration.md"
     ]
   },
-  "separator": "-",
+  "separator": "_",
   "linkTemplate": "./%s",
   "menuFile": "_Sidebar.md",
   "multilang": false,
