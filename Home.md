@@ -1,6 +1,6 @@
 # Welcome to the Smooth Boot wiki!
 
-Smooth Boot is a mod that improves Minecraft multithread scheduling.
+Smooth Boot is a mod that improves Minecraft multithread scheduling. The result is the Minecraft will load much smoother.
 
 The mod is actually quite simple, it accomplishes this by modifying a few parameters Java offers to tweak parallel execution. This includes the number of threads used by Minecraft executors, and the priority of each thread. There are also some tasks that run faster using one thread compared to multiple threads, so these can be extracted to run on only one thread.
 
