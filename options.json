@@ -9,7 +9,8 @@
     "order": [
       "Home.md",
       "Version-Support.md",
-      "Configuration.md"
+      "Configuration.md",
+      "Configuration~-Fabric 1.16.md"
     ]
   },
   "separator": "~",
