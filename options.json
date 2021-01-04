@@ -11,7 +11,9 @@
       "Version-Support.md",
       "Configuration.md",
       "Configuration~-Fabric-1.16.md",
-      "Configuration~-Fabric-1.14-and-1.15.md"
+      "Configuration~-Fabric-1.14-and-1.15.md",
+      "Configuration~-Forge-1.16.md",
+      "Configuration~-Forge-1.14-and-1.15.md"
     ]
   },
   "separator": "~",
