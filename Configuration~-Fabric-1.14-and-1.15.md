@@ -25,7 +25,7 @@ Technical detail: this calls [`Thread.setPriority`](https://docs.oracle.com/java
 Option | Smooth Boot Default Value | Vanilla Default Value | Notes
 :--- | :---: | :---: | :--- 
 Game Thread Priority | 5 | 5 | For the main thread of the client/server. 
-Main Worker Priority | 3 | 5 | For the threads created by Bootstrap Worker.
+Main Worker Priority | 3 | 5 | For the threads created by Main Worker.
 Integrated Server Priority | 5 | 5 | For the client integrated server thread. Does nothing on (actual) servers.
 
 ## Optimizations

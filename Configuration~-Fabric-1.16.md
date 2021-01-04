@@ -27,6 +27,6 @@ Option | Smooth Boot Default Value | Vanilla Default Value | Notes
 :--- | :---: | :---: | :--- 
 Game Thread Priority | 5 | 5 | For the main thread of the client/server. 
 Bootstrap Worker Priority | 3 | 5 | For the threads created by Bootstrap Worker.
-Main Worker Priority | 3 | 5 | For the threads created by Bootstrap Worker.
+Main Worker Priority | 3 | 5 | For the threads created by Main Worker.
 IO Worker Priority | 3 | 5 | For the threads created by IO Worker. IO Worker is used for reading/writing chunks and saving screenshots.
 Integrated Server Priority | 5 | 5 | For the client integrated server thread. Does nothing on (actual) servers.
