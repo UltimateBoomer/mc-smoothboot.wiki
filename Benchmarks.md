@@ -9,6 +9,7 @@ CPU: Intel i7 4770
 GPU: Nvidia GTX 1060
 RAM: 32GB ddr3 1800
 Drive: 500 GB WD Blue Sata SSD
+OS: Windows 10
 ```
 
 ### Fabric 1.16.4 - No mods - Smooth Boot 1.3.2 Default settings
