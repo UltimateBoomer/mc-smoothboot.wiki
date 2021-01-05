@@ -2,7 +2,7 @@ Although the intention of Smooth Boot was not to improve Minecraft performance, 
 
 The run starts on clicking "play" in the Minecraft launcher, and end when the Mojang logo starts fading.
 
-The following tests are done on the following setup:
+The tests are done on the following setup:
 
 ```
 CPU: Intel i7 4770
