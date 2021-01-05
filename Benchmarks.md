@@ -21,7 +21,7 @@ JVM Arguments: -Xms4G -Xmx4G -XX:+UnlockExperimentalVMOptions -XX:+UseShenandoah
 Without Smooth Boot: 31s\
 With Smooth Boot: 18s
 
-### Fabric 1.16.4 - All of Fabric 3 2.5.7 - Smooth Boot 1.3.2 Default settings
+### Fabric 1.16.4 - All of Fabric 3 2.5.7 (162 mods + 60 libraries) - Smooth Boot 1.3.2 Default settings
 
 ```
 JRE Version: AdoptOpenJDK 11.0.9
