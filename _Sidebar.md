@@ -5,6 +5,7 @@
     * [Fabric 1.14 and 1.15](./Configuration~-Fabric-1.14-and-1.15)
     * [Forge 1.16](./Configuration~-Forge-1.16)
     * [Forge 1.14 and 1.15](./Configuration~-Forge-1.14-and-1.15)
+  * [Benchmarks](./Benchmarks)
   * [Including Smooth Boot in Development Workspace](./Including-Smooth-Boot-in-Development-Workspace)
 
 
