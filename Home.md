@@ -6,10 +6,10 @@ The mod is actually quite simple, it accomplishes this by modifying a few parame
 
 Everything Smooth Boot changes is configurable in the mod config. In the Fabric version, you can edit the config in Mod Menu. The effects are applied after restart. In the Forge version, there is no config GUI, but you can still edit the config in the config folder. The config file is `smoothboot.json`.
 
-## Compatibility
+## Compability
 
-There are no known conflicts with any mod.
+There are current no known conflicts with any mod.
 
-### LazyDFU
+### [LazyDFU](https://github.com/astei/lazydfu)
 
 Smooth Boot will work alongside LazyDFU.
