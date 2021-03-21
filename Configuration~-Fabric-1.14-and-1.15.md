@@ -34,4 +34,4 @@ These are additional optimizations by Smooth Boot.
 
 Option | Smooth Boot Default Value | Vanilla Default Value | Notes
 :--- | :---: | :---: | :--- 
-DataFixer Building | true | false | Datafixer building does not parallelize well and runs faster on a single threaded executor. This optimization can improve the initial loading time. This could be system dependant, so you may want to test this.
+DataFixer Building | true | false | Datafixer building is very CPU intensive and interferes with how Minecraft normally loads. This optimization forces the datafixers to run on a separate single-threaded executor, which can improve loading times.

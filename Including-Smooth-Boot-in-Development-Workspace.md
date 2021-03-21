@@ -1,7 +1,19 @@
-Smooth Boot is available on JCenter. If you are a mod developer, you can include Smooth Boot in your workspace.
+
+
+If you are a mod developer, you can include Smooth Boot in your workspace.
 This makes Minecraft launch faster and smoother, which makes mod development more efficient.
 
-To use Smooth Boot, add the following to your `build.gradle` dependencies:
+To use Smooth Boot, add the following to your `build.gradle` dependencies. There are two methods:
+
+## Jitpack (new)
+
+### Fabric
+
+```
+modRuntime "com.github.ultimateboomer:mc-smoothboot:{smoothboot_version}"
+```
+
+## JCenter (legacy)
 
 ### Fabric
 
