@@ -1,7 +1,7 @@
   * [Home](./Home)
   * [Version Support](./Version-Support)
   * [Configuration](./Configuration)
-    * [Fabric 1.16](./Configuration~-Fabric-1.16)
+    * [Fabric 1.16+](./Configuration~-Fabric-1.16+)
     * [Fabric 1.14 and 1.15](./Configuration~-Fabric-1.14-and-1.15)
     * [Forge 1.16](./Configuration~-Forge-1.16)
     * [Forge 1.14 and 1.15](./Configuration~-Forge-1.14-and-1.15)
