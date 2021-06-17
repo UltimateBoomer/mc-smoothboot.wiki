@@ -2,7 +2,7 @@ Smooth Boot is available in these Minecraft/mod loader versions:
 
 | | 1.12 | 1.14 | 1.15 | 1.16 | 1.17
 :---|:---:|:---:|:---:|:---:|:---:|
-**Fabric** | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :construction:
+**Fabric** | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 **Forge** | :construction:&ast;&ast; | :heavy_check_mark:&ast; | :heavy_check_mark:&ast; | :heavy_check_mark:&ast; | :x:
 
 &ast; : Requires MixinBootstrap on all 1.14 versions, 1.15 versions older than 31.2.44 and 1.16 versions older than 32.0.72
